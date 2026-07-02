@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surprise for You</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- หน้าล็อกอิน -->
+    <div id="login-screen" class="screen">
+        <div class="box">
+            <h1>สวัสดีคับ รหัส 1437  </h1>
+            <input type="password" id="password" placeholder="ใส่รหัสผ่านตรงนี้สิ">
+            <br><br>
+            <button onclick="checkPassword()">กดส่งข้อความ</button>
+        </div>
+    </div>
+
+       <!-- หน้าแสดงผล -->
+    <div id="main-screen" class="screen hidden">
+        <div id="heart-container"></div>
+        
+        <!-- ส่วนแสดงรูปภาพ 3 รูป -->
+        <div class="image-gallery">
+            <img src="https://img1.pic.in.th/images/1000048924.jpg" alt="Rose 1" class="rose">
+            <img src="https://img1.pic.in.th/images/1000048940.jpg" alt="Rose 2" class="rose">
+            <img src="https://img2.pic.in.th/1000048941.jpg" alt="Rose 3" class="rose">
+        </div>
+   
+        <h2 id="message"></h2>
+    </div>
+
+    <!-- ปุ่มควบคุมเพลง -->
+    <div class="audio-control">
+        <button id="music-btn" onclick="toggleMusic()">🎵 เปิด/ปิด เพลง</button>
+        <audio id="bg-music" loop>
+            <source src="/เพลง/ILLSLICK - ธรรมดา [Official Audio] Lyrics.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

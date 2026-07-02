@@ -1,0 +1,93 @@
+/* --- การตั้งค่าพื้นฐาน --- */
+body { 
+    margin: 0; 
+    font-family: 'Arial', sans-serif; 
+    overflow: hidden; 
+}
+.screen { 
+    width: 100vw; 
+    height: 100vh; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    transition: 0.5s; 
+}
+.hidden { display: none; }
+
+/* --- หน้าแรก (Login) --- */
+#login-screen { 
+    background: linear-gradient(135deg, #ffccd5, #ff4d6d); 
+}
+.box { 
+    background: white; 
+    padding: 30px; 
+    border-radius: 20px; 
+    text-align: center; 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); 
+}
+
+/* --- หน้าสอง (Main) --- */
+#main-screen { 
+    background: linear-gradient(to bottom, #fff0f3, #ffb3c1); 
+    flex-direction: column; 
+    position: relative; 
+}
+.rose { 
+    width: 200px; 
+    animation: bounce 2s infinite; 
+    z-index: 2; 
+}
+#message {
+    font-size: 3rem;
+    color: #ff4d6d;
+    text-shadow: 2px 2px 5px white;
+    z-index: 10; 
+    margin-top: 20px;
+}
+
+/* --- ส่วนของหัวใจ (ระบบใหม่) --- */
+#heart-container {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1; 
+}
+.heart {
+    position: absolute;
+    color: #ff4d6d;
+    font-size: 30px;
+    animation: floatUp 4s linear forwards;
+}
+@keyframes floatUp {
+    0% { transform: translateY(100vh) scale(0); opacity: 1; }
+    50% { opacity: 1; }
+    100% { transform: translateY(-10vh) scale(1.5); opacity: 0; }
+}
+
+/* --- ปุ่มเพลง --- */
+.audio-control { 
+    position: fixed; 
+    bottom: 20px; 
+    width: 100%; 
+    text-align: center; 
+    z-index: 20; 
+}
+button { 
+    padding: 10px 20px; 
+    border-radius: 20px; 
+    border: none; 
+    cursor: pointer; 
+    background: #ff758f; 
+    color: white; 
+    font-weight: bold;
+    transition: 0.3s;
+}
+button:hover { background: #ff4d6d; }
+
+/* --- แอนิเมชันกุหลาบ --- */
+@keyframes bounce { 
+    0%, 100% { transform: translateY(0); } 
+    50% { transform: translateY(-20px); } 
+}
